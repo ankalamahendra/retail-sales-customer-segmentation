@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large local data files
+data/raw/*.xlsx
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.xlsx
