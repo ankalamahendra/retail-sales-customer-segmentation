@@ -1,0 +1,751 @@
+{
+  "kpis": {
+    "total_revenue": 9805717.6,
+    "total_orders": 20573,
+    "total_quantity": 5806696,
+    "total_line_items": 502476,
+    "average_order_value": 476.63,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2010-12-09 20:01:00"
+  },
+  "monthly": [
+    {
+      "month": "2009-12",
+      "revenue": 798118.53,
+      "orders": 1666,
+      "quantity": 425226,
+      "active_days": 21,
+      "rev_per_active_day": 38005.64,
+      "mom_growth_pct": null,
+      "share_pct": 8.14
+    },
+    {
+      "month": "2010-01",
+      "revenue": 612365.5,
+      "orders": 1049,
+      "quantity": 390417,
+      "active_days": 24,
+      "rev_per_active_day": 25515.23,
+      "mom_growth_pct": -23.27,
+      "share_pct": 6.24
+    },
+    {
+      "month": "2010-02",
+      "revenue": 537926.7,
+      "orders": 1189,
+      "quantity": 381627,
+      "active_days": 24,
+      "rev_per_active_day": 22413.61,
+      "mom_growth_pct": -12.16,
+      "share_pct": 5.49
+    },
+    {
+      "month": "2010-03",
+      "revenue": 761748.53,
+      "orders": 1647,
+      "quantity": 525046,
+      "active_days": 27,
+      "rev_per_active_day": 28212.91,
+      "mom_growth_pct": 41.61,
+      "share_pct": 7.77
+    },
+    {
+      "month": "2010-04",
+      "revenue": 646451.56,
+      "orders": 1435,
+      "quantity": 366072,
+      "active_days": 23,
+      "rev_per_active_day": 28106.59,
+      "mom_growth_pct": -15.14,
+      "share_pct": 6.59
+    },
+    {
+      "month": "2010-05",
+      "revenue": 643585.64,
+      "orders": 1484,
+      "quantity": 395442,
+      "active_days": 24,
+      "rev_per_active_day": 26816.07,
+      "mom_growth_pct": -0.44,
+      "share_pct": 6.56
+    },
+    {
+      "month": "2010-06",
+      "revenue": 696651.27,
+      "orders": 1612,
+      "quantity": 406240,
+      "active_days": 26,
+      "rev_per_active_day": 26794.28,
+      "mom_growth_pct": 8.25,
+      "share_pct": 7.1
+    },
+    {
+      "month": "2010-07",
+      "revenue": 633079.42,
+      "orders": 1507,
+      "quantity": 337560,
+      "active_days": 26,
+      "rev_per_active_day": 24349.21,
+      "mom_growth_pct": -9.13,
+      "share_pct": 6.46
+    },
+    {
+      "month": "2010-08",
+      "revenue": 674192.89,
+      "orders": 1402,
+      "quantity": 471939,
+      "active_days": 26,
+      "rev_per_active_day": 25930.5,
+      "mom_growth_pct": 6.49,
+      "share_pct": 6.88
+    },
+    {
+      "month": "2010-09",
+      "revenue": 869277.16,
+      "orders": 1789,
+      "quantity": 583369,
+      "active_days": 26,
+      "rev_per_active_day": 33433.74,
+      "mom_growth_pct": 28.94,
+      "share_pct": 8.87
+    },
+    {
+      "month": "2010-10",
+      "revenue": 1094563.63,
+      "orders": 2244,
+      "quantity": 619515,
+      "active_days": 26,
+      "rev_per_active_day": 42098.6,
+      "mom_growth_pct": 25.92,
+      "share_pct": 11.16
+    },
+    {
+      "month": "2010-11",
+      "revenue": 1429751.84,
+      "orders": 2719,
+      "quantity": 724268,
+      "active_days": 26,
+      "rev_per_active_day": 54990.46,
+      "mom_growth_pct": 30.62,
+      "share_pct": 14.58
+    },
+    {
+      "month": "2010-12",
+      "revenue": 408004.93,
+      "orders": 830,
+      "quantity": 179975,
+      "active_days": 8,
+      "rev_per_active_day": 51000.62,
+      "mom_growth_pct": -71.46,
+      "share_pct": 4.16
+    }
+  ],
+  "quarterly": [
+    {
+      "quarter": "2009Q4",
+      "revenue": 798118.53,
+      "orders": 1666,
+      "active_days": 21,
+      "rev_per_active_day": 38005.64
+    },
+    {
+      "quarter": "2010Q1",
+      "revenue": 1912040.73,
+      "orders": 3885,
+      "active_days": 75,
+      "rev_per_active_day": 25493.88
+    },
+    {
+      "quarter": "2010Q2",
+      "revenue": 1986688.47,
+      "orders": 4531,
+      "active_days": 73,
+      "rev_per_active_day": 27214.91
+    },
+    {
+      "quarter": "2010Q3",
+      "revenue": 2176549.47,
+      "orders": 4698,
+      "active_days": 78,
+      "rev_per_active_day": 27904.48
+    },
+    {
+      "quarter": "2010Q4",
+      "revenue": 2932320.4,
+      "orders": 5793,
+      "active_days": 60,
+      "rev_per_active_day": 48872.01
+    }
+  ],
+  "products": {
+    "total_skus": 4089,
+    "skus_for_50pct_rev": 273,
+    "skus_for_80pct_rev": 915,
+    "top_20pct_sku_rev_share": 77.36,
+    "low_perf_under_10gbp": 159,
+    "total_merch_return_value": 247901.37,
+    "total_merch_return_units": 209862,
+    "top10_by_revenue": [
+      {
+        "StockCode": "22423",
+        "Description": "REGENCY CAKESTAND 3 TIER",
+        "revenue": 169912.76,
+        "quantity": 13685,
+        "orders": 2019,
+        "revenue_share_pct": 1.73
+      },
+      {
+        "StockCode": "85123A",
+        "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "revenue": 160345.63,
+        "quantity": 58691,
+        "orders": 3315,
+        "revenue_share_pct": 1.64
+      },
+      {
+        "StockCode": "85099B",
+        "Description": "JUMBO BAG RED RETROSPOT",
+        "revenue": 91087.97,
+        "quantity": 50223,
+        "orders": 1990,
+        "revenue_share_pct": 0.93
+      },
+      {
+        "StockCode": "84879",
+        "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+        "revenue": 72890.19,
+        "quantity": 45228,
+        "orders": 1412,
+        "revenue_share_pct": 0.74
+      },
+      {
+        "StockCode": "22086",
+        "Description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+        "revenue": 58127.3,
+        "quantity": 17205,
+        "orders": 957,
+        "revenue_share_pct": 0.59
+      },
+      {
+        "StockCode": "47566",
+        "Description": "PARTY BUNTING",
+        "revenue": 49664.12,
+        "quantity": 10079,
+        "orders": 1013,
+        "revenue_share_pct": 0.51
+      },
+      {
+        "StockCode": "84347",
+        "Description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+        "revenue": 47954.49,
+        "quantity": 23037,
+        "orders": 347,
+        "revenue_share_pct": 0.49
+      },
+      {
+        "StockCode": "21843",
+        "Description": "RED RETROSPOT CAKE STAND",
+        "revenue": 44994.25,
+        "quantity": 4251,
+        "orders": 1025,
+        "revenue_share_pct": 0.46
+      },
+      {
+        "StockCode": "48138",
+        "Description": "DOOR MAT UNION FLAG",
+        "revenue": 42095.6,
+        "quantity": 6406,
+        "orders": 1072,
+        "revenue_share_pct": 0.43
+      },
+      {
+        "StockCode": "20685",
+        "Description": "DOOR MAT RED SPOT",
+        "revenue": 39762.78,
+        "quantity": 5880,
+        "orders": 1066,
+        "revenue_share_pct": 0.41
+      }
+    ],
+    "top10_by_quantity": [
+      {
+        "StockCode": "21212",
+        "Description": "PACK OF 72 RETRO SPOT CAKE CASES",
+        "quantity": 60076,
+        "revenue": 31702.35,
+        "orders": 1853
+      },
+      {
+        "StockCode": "85123A",
+        "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "quantity": 58691,
+        "revenue": 160345.63,
+        "orders": 3315
+      },
+      {
+        "StockCode": "84077",
+        "Description": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+        "quantity": 54947,
+        "revenue": 11383.97,
+        "orders": 501
+      },
+      {
+        "StockCode": "85099B",
+        "Description": "JUMBO BAG RED RETROSPOT",
+        "quantity": 50223,
+        "revenue": 91087.97,
+        "orders": 1990
+      },
+      {
+        "StockCode": "17003",
+        "Description": "BROCADE RING PURSE",
+        "quantity": 48374,
+        "revenue": 8922.8,
+        "orders": 230
+      },
+      {
+        "StockCode": "84879",
+        "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+        "quantity": 45228,
+        "revenue": 72890.19,
+        "orders": 1412
+      },
+      {
+        "StockCode": "84991",
+        "Description": "60 TEATIME FAIRY CAKE CASES",
+        "quantity": 36348,
+        "revenue": 18151.4,
+        "orders": 1336
+      },
+      {
+        "StockCode": "22197",
+        "Description": "SMALL POPCORN HOLDER",
+        "quantity": 32962,
+        "revenue": 29553.87,
+        "orders": 994
+      },
+      {
+        "StockCode": "21977",
+        "Description": "PACK OF 60 PINK PAISLEY CAKE CASES",
+        "quantity": 31805,
+        "revenue": 16187.31,
+        "orders": 1155
+      },
+      {
+        "StockCode": "21232",
+        "Description": "STRAWBERRY CERAMIC TRINKET BOX",
+        "quantity": 27059,
+        "revenue": 34411.68,
+        "orders": 1640
+      }
+    ],
+    "bottom10_by_revenue": [
+      {
+        "StockCode": "PADS",
+        "Description": "PADS TO MATCH ALL CUSHIONS",
+        "revenue": 0.01,
+        "quantity": 14,
+        "orders": 14
+      },
+      {
+        "StockCode": "84205C",
+        "Description": "HAPPY BIRTHDAY GINGER CAT CARD",
+        "revenue": 0.38,
+        "quantity": 2,
+        "orders": 1
+      },
+      {
+        "StockCode": "35930",
+        "Description": "PINK HEART CHRISTMAS DECORATION",
+        "revenue": 0.38,
+        "quantity": 1,
+        "orders": 1
+      },
+      {
+        "StockCode": "84206C",
+        "Description": "CHAMPAGNE TRAY BLANK CARD",
+        "revenue": 0.38,
+        "quantity": 2,
+        "orders": 2
+      },
+      {
+        "StockCode": "79151B",
+        "Description": "SILICON CUBE 25W, BLUE",
+        "revenue": 0.42,
+        "quantity": 1,
+        "orders": 1
+      },
+      {
+        "StockCode": "84206B",
+        "Description": "CAT W SUNGLASSES BLANK CARD",
+        "revenue": 0.76,
+        "quantity": 4,
+        "orders": 1
+      },
+      {
+        "StockCode": "20721",
+        "Description": "OWLS CHARLOTTE BAG",
+        "revenue": 0.85,
+        "quantity": 1,
+        "orders": 1
+      },
+      {
+        "StockCode": "44092B",
+        "Description": "BLUE WHITE PLASTIC RINGS LAMPSHADE",
+        "revenue": 0.85,
+        "quantity": 1,
+        "orders": 1
+      },
+      {
+        "StockCode": "79157B",
+        "Description": "UBO-LIGHT TRIOBASE BLUE",
+        "revenue": 0.85,
+        "quantity": 1,
+        "orders": 1
+      },
+      {
+        "StockCode": "84201C",
+        "Description": "HAPPY BIRTHDAY CARD TEDDY/CAKE",
+        "revenue": 0.95,
+        "quantity": 5,
+        "orders": 2
+      }
+    ],
+    "top10_returns": [
+      {
+        "StockCode": "22423",
+        "ProductLabel": "REGENCY CAKESTAND 3 TIER",
+        "return_value": 7027.05,
+        "return_qty": 611,
+        "return_invoices": 166,
+        "return_rate_pct": 4.14
+      },
+      {
+        "StockCode": "79323W",
+        "ProductLabel": "WHITE CHERRY LIGHTS",
+        "return_value": 6367.1,
+        "return_qty": 1080,
+        "return_invoices": 123,
+        "return_rate_pct": 35.28
+      },
+      {
+        "StockCode": "79323P",
+        "ProductLabel": "PINK CHERRY LIGHTS",
+        "return_value": 3967.35,
+        "return_qty": 685,
+        "return_invoices": 84,
+        "return_rate_pct": 28.83
+      },
+      {
+        "StockCode": "84078A",
+        "ProductLabel": "SET/4 WHITE RETRO STORAGE CUBES",
+        "return_value": 3939.4,
+        "return_qty": 112,
+        "return_invoices": 12,
+        "return_rate_pct": 14.29
+      },
+      {
+        "StockCode": "22138",
+        "ProductLabel": "BAKING SET 9 PIECE RETROSPOT",
+        "return_value": 3761.65,
+        "return_qty": 795,
+        "return_invoices": 184,
+        "return_rate_pct": 17.34
+      },
+      {
+        "StockCode": "71477",
+        "ProductLabel": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+        "return_value": 3730.25,
+        "return_qty": 1349,
+        "return_invoices": 39,
+        "return_rate_pct": 14.42
+      },
+      {
+        "StockCode": "85220",
+        "ProductLabel": "SMALL FAIRY CAKE FRIDGE MAGNETS",
+        "return_value": 3645.65,
+        "return_qty": 2513,
+        "return_invoices": 2,
+        "return_rate_pct": 53.03
+      },
+      {
+        "StockCode": "21843",
+        "ProductLabel": "RED RETROSPOT CAKE STAND",
+        "return_value": 2921.1,
+        "return_qty": 278,
+        "return_invoices": 116,
+        "return_rate_pct": 6.49
+      },
+      {
+        "StockCode": "85123A",
+        "ProductLabel": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "return_value": 2765.35,
+        "return_qty": 1060,
+        "return_invoices": 93,
+        "return_rate_pct": 1.72
+      },
+      {
+        "StockCode": "79323LP",
+        "ProductLabel": "LIGHT PINK CHERRY LIGHTS",
+        "return_value": 2702.8,
+        "return_qty": 458,
+        "return_invoices": 59,
+        "return_rate_pct": 31.87
+      }
+    ]
+  },
+  "geography": {
+    "total_countries": 40,
+    "uk_revenue": 8453994.79,
+    "uk_revenue_share_pct": 86.21,
+    "uk_orders": 19053,
+    "uk_customers": 3953,
+    "intl_revenue": 1351722.81,
+    "intl_revenue_share_pct": 13.79,
+    "intl_orders": 1520,
+    "top10_countries": [
+      {
+        "Country": "United Kingdom",
+        "revenue": 8453994.79,
+        "orders": 19053,
+        "quantity": 4698413,
+        "identified_customers": 3953,
+        "revenue_share_pct": 86.21,
+        "order_share_pct": 92.61,
+        "aov": 443.71
+      },
+      {
+        "Country": "EIRE",
+        "revenue": 357696.08,
+        "orders": 309,
+        "quantity": 192914,
+        "identified_customers": 3,
+        "revenue_share_pct": 3.65,
+        "order_share_pct": 1.5,
+        "aov": 1157.59
+      },
+      {
+        "Country": "Netherlands",
+        "revenue": 266061.67,
+        "orders": 124,
+        "quantity": 183463,
+        "identified_customers": 22,
+        "revenue_share_pct": 2.71,
+        "order_share_pct": 0.6,
+        "aov": 2145.66
+      },
+      {
+        "Country": "Germany",
+        "revenue": 182889.93,
+        "orders": 325,
+        "quantity": 107633,
+        "identified_customers": 67,
+        "revenue_share_pct": 1.87,
+        "order_share_pct": 1.58,
+        "aov": 562.74
+      },
+      {
+        "Country": "France",
+        "revenue": 132257.71,
+        "orders": 227,
+        "quantity": 162510,
+        "identified_customers": 45,
+        "revenue_share_pct": 1.35,
+        "order_share_pct": 1.1,
+        "aov": 582.63
+      },
+      {
+        "Country": "Denmark",
+        "revenue": 50348.85,
+        "orders": 25,
+        "quantity": 229659,
+        "identified_customers": 9,
+        "revenue_share_pct": 0.51,
+        "order_share_pct": 0.12,
+        "aov": 2013.95
+      },
+      {
+        "Country": "Sweden",
+        "revenue": 49490.31,
+        "orders": 65,
+        "quantity": 52500,
+        "identified_customers": 16,
+        "revenue_share_pct": 0.5,
+        "order_share_pct": 0.32,
+        "aov": 761.39
+      },
+      {
+        "Country": "Spain",
+        "revenue": 42854.91,
+        "orders": 58,
+        "quantity": 22739,
+        "identified_customers": 22,
+        "revenue_share_pct": 0.44,
+        "order_share_pct": 0.28,
+        "aov": 738.88
+      },
+      {
+        "Country": "Switzerland",
+        "revenue": 41182.39,
+        "orders": 36,
+        "quantity": 22205,
+        "identified_customers": 14,
+        "revenue_share_pct": 0.42,
+        "order_share_pct": 0.17,
+        "aov": 1143.96
+      },
+      {
+        "Country": "Australia",
+        "revenue": 30313.35,
+        "orders": 35,
+        "quantity": 20184,
+        "identified_customers": 15,
+        "revenue_share_pct": 0.31,
+        "order_share_pct": 0.17,
+        "aov": 866.1
+      }
+    ]
+  },
+  "customers": {
+    "identified_customers": 4285,
+    "identified_revenue": 8639657.21,
+    "identified_revenue_share_pct": 88.11,
+    "guest_line_items": 102908,
+    "guest_orders": 1607,
+    "guest_revenue": 1166060.39,
+    "avg_customer_spend": 2016.26,
+    "median_customer_spend": 692.24,
+    "avg_purchase_frequency": 4.43,
+    "median_purchase_frequency": 2.0,
+    "repeat_customers": 2872,
+    "repeat_customer_pct": 67.02,
+    "repeat_revenue": 8143528.84,
+    "repeat_revenue_pct": 94.26,
+    "one_time_customers": 1413,
+    "one_time_customer_pct": 32.98,
+    "one_time_revenue_pct": 5.74,
+    "top_10pct_customer_rev_share": 59.75,
+    "top_20pct_customer_rev_share": 73.38
+  },
+  "customer_frequency_buckets": [
+    {
+      "freq_bucket": "1 order",
+      "customers": 1413,
+      "revenue": 496128.37,
+      "cust_pct": 32.98,
+      "rev_pct": 5.74
+    },
+    {
+      "freq_bucket": "2 orders",
+      "customers": 806,
+      "revenue": 551547.7,
+      "cust_pct": 18.81,
+      "rev_pct": 6.38
+    },
+    {
+      "freq_bucket": "3-5 orders",
+      "customers": 1142,
+      "revenue": 1687623.33,
+      "cust_pct": 26.65,
+      "rev_pct": 19.53
+    },
+    {
+      "freq_bucket": "6-10 orders",
+      "customers": 595,
+      "revenue": 1685284.61,
+      "cust_pct": 13.89,
+      "rev_pct": 19.51
+    },
+    {
+      "freq_bucket": "11+ orders",
+      "customers": 329,
+      "revenue": 4219073.2,
+      "cust_pct": 7.68,
+      "rev_pct": 48.83
+    }
+  ],
+  "time_patterns": {
+    "total_calendar_days": 374,
+    "active_trading_days": 307,
+    "inactive_days": 67,
+    "non_saturday_inactive_dates": [
+      "2009-12-24 (Thu)",
+      "2009-12-25 (Fri)",
+      "2009-12-27 (Sun)",
+      "2009-12-28 (Mon)",
+      "2009-12-29 (Tue)",
+      "2009-12-30 (Wed)",
+      "2009-12-31 (Thu)",
+      "2010-01-01 (Fri)",
+      "2010-01-03 (Sun)",
+      "2010-04-02 (Fri)",
+      "2010-04-04 (Sun)",
+      "2010-04-05 (Mon)",
+      "2010-05-03 (Mon)",
+      "2010-05-31 (Mon)",
+      "2010-08-30 (Mon)"
+    ],
+    "peak_day": "2010-11-15 (Monday)",
+    "peak_day_revenue": 103336.35,
+    "weekday": [
+      {
+        "DayOfWeek": "Monday",
+        "revenue": 1785742.88,
+        "orders": 3271,
+        "active_dates": 48,
+        "avg_rev_per_operating_day": 37202.98
+      },
+      {
+        "DayOfWeek": "Tuesday",
+        "revenue": 1876761.08,
+        "orders": 3720,
+        "active_dates": 53,
+        "avg_rev_per_operating_day": 35410.59
+      },
+      {
+        "DayOfWeek": "Wednesday",
+        "revenue": 1694713.26,
+        "orders": 3691,
+        "active_dates": 53,
+        "avg_rev_per_operating_day": 31975.72
+      },
+      {
+        "DayOfWeek": "Thursday",
+        "revenue": 1976378.28,
+        "orders": 4205,
+        "active_dates": 52,
+        "avg_rev_per_operating_day": 38007.27
+      },
+      {
+        "DayOfWeek": "Friday",
+        "revenue": 1444547.76,
+        "orders": 2947,
+        "active_dates": 50,
+        "avg_rev_per_operating_day": 28890.96
+      },
+      {
+        "DayOfWeek": "Saturday",
+        "revenue": 9803.05,
+        "orders": 30,
+        "active_dates": 1,
+        "avg_rev_per_operating_day": 9803.05
+      },
+      {
+        "DayOfWeek": "Sunday",
+        "revenue": 1017771.28,
+        "orders": 2709,
+        "active_dates": 50,
+        "avg_rev_per_operating_day": 20355.43
+      }
+    ]
+  },
+  "charts_generated": [
+    "01_monthly_revenue_and_mom_growth.png",
+    "02_quarterly_and_seasonal_revenue.png",
+    "03_top_products_revenue_and_quantity.png",
+    "04_product_pareto_and_returns.png",
+    "05_geographical_performance.png",
+    "06_customer_behavior_analysis.png",
+    "07_weekday_and_daily_trends.png"
+  ]
+}

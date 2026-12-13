@@ -1,0 +1,41 @@
+CountryKey,Country,RegionGroup,IsSpecified
+1,Australia,International,True
+2,Austria,International,True
+3,Bahrain,International,True
+4,Belgium,International,True
+5,Bermuda,International,True
+6,Brazil,International,True
+7,Canada,International,True
+8,Channel Islands,International,True
+9,Cyprus,International,True
+10,Denmark,International,True
+11,EIRE,International,True
+12,Finland,International,True
+13,France,International,True
+14,Germany,International,True
+15,Greece,International,True
+16,Hong Kong,International,True
+17,Iceland,International,True
+18,Israel,International,True
+19,Italy,International,True
+20,Japan,International,True
+21,Korea,International,True
+22,Lebanon,International,True
+23,Lithuania,International,True
+24,Malta,International,True
+25,Netherlands,International,True
+26,Nigeria,International,True
+27,Norway,International,True
+28,Poland,International,True
+29,Portugal,International,True
+30,RSA,International,True
+31,Singapore,International,True
+32,Spain,International,True
+33,Sweden,International,True
+34,Switzerland,International,True
+35,Thailand,International,True
+36,USA,International,True
+37,United Arab Emirates,International,True
+38,United Kingdom,United Kingdom,True
+39,Unspecified,Unspecified,False
+40,West Indies,International,True
